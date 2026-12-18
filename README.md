@@ -2,6 +2,10 @@
 
 A [babashka pod](https://github.com/babashka/babashka.pods) for watching files.
 
+Use [babashka.filewatcher](https://github.com/babashka/filewatcher) instead of
+this pod. It requires babashka 1.13.220 or newer. See
+[Migrating from pods](https://github.com/babashka/filewatcher#migrating-from-pods).
+
 Implemented using the Go [fsnotify](https://github.com/fsnotify/fsnotify) library.
 
 ## Status
